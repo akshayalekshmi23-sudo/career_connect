@@ -1,0 +1,26 @@
+{
+  "name": "full-stack-careerconnect-root",
+  "version": "1.0.0",
+  "description": "CareerConnect - Complete Full-Stack Job and Internship Portal Root Workspace",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix careerconnect/backend start",
+    "dev:backend": "npm --prefix careerconnect/backend run dev",
+    "dev:frontend": "npm --prefix careerconnect/frontend run dev",
+    "build": "npm --prefix careerconnect/frontend run build",
+    "test:backend": "npm --prefix careerconnect/backend run test",
+    "test:frontend": "npm --prefix careerconnect/frontend run test",
+    "test": "npm --prefix careerconnect run test",
+    "seed": "npm --prefix careerconnect/backend run seed"
+  },
+  "keywords": [
+    "job-portal",
+    "internship",
+    "full-stack",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "CareerConnect",
+  "license": "MIT"
+}

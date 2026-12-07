@@ -1,0 +1,25 @@
+{
+  "name": "careerconnect-monorepo",
+  "version": "1.0.0",
+  "description": "CareerConnect - Complete Full-Stack Job and Internship Portal",
+  "private": true,
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend run test",
+    "test:frontend": "npm --prefix frontend run test",
+    "test": "npm run test:backend && npm run test:frontend",
+    "seed": "npm --prefix backend run seed"
+  },
+  "keywords": [
+    "job-portal",
+    "internship",
+    "react",
+    "node",
+    "express",
+    "mongodb"
+  ],
+  "author": "CareerConnect",
+  "license": "MIT"
+}
